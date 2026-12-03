@@ -1,6 +1,6 @@
 # AP-Manual for Senran Kagura: Estival Versus
 # Requirements
-- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases)
+- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest)
 - Senran Kagura Estival Versus ([Steam](https://store.steampowered.com/app/502800/SENRAN_KAGURA_ESTIVAL_VERSUS/))
 - (Optional) DLC: [Dual Blooming Hearts](https://store.steampowered.com/app/588961/SENRAN_KAGURA_ESTIVAL_VERSUS__Dual_Blooming_Hearts/) (11 Missions), [Mission Pack](https://store.steampowered.com/app/588300/SENRAN_KAGURA_ESTIVAL_VERSUS__Mission_Pack/) (6 Missions)
 - (Optional, Reccommended) Univseral Tracker
@@ -14,6 +14,7 @@
 - Playable Characters/Shinobis
 - Field Items (Bombshells only)
 - Festival Platforms
+- Shinobi Panties (Unlocks that Shinobi's "Girl's Heart"-Mission set)
 # Rules & Restrictions
 - Starting off the Randomizer, you lose access to the following:
   - Guard, Aerial Rave, Double Jump
