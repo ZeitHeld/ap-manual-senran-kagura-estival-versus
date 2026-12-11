@@ -2,7 +2,7 @@
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
   "game": "Senran Kagura: Estival Versus",
   "creator": "Held_der_Zeit",
-  "filler_item_name": "Shinobi Pride",
+  "filler_item_name": ["Shinobi Pride", "Futomaki Roll"],
   "starting_items": [
     {
       "item_categories": [
