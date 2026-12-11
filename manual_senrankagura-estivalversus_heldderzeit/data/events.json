@@ -74,7 +74,9 @@
         {
             "name": "Can Frantic",
             "requires": "|Frantic Mode| AND |Guard|",
-            "category": "#Capabilities",
+            "category": [
+                "#Capabilities"
+            ],
             "visible": true
         },
 		{
@@ -112,7 +114,9 @@
         {
             "name": "Can Wallrun",
             "requires": "|Aerial Rave|",
-            "category": "#Capabilities",
+            "category": [
+                "#Capabilities"
+            ],
             "visible": true
         }
     ]
