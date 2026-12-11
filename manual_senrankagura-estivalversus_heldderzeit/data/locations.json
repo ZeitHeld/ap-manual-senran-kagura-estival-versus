@@ -9,7 +9,7 @@
                 "Mission Clear"
             ],
             "region": "Eve Festival",
-            "requires": "|Ryobi| AND |Ryona|",
+            "requires": "|Ryoubi| AND |Ryouna|",
             "hint_entrance": "Eve Festival",
             "sort-key": "key-0-1-1"
         },
@@ -85,7 +85,7 @@
                 "Mission Clear"
             ],
             "region": "Festival Day 1",
-            "requires": "|Ryona|",
+            "requires": "|Ryouna|",
             "hint_entrance": "Day 1",
             "sort-key": "key-0-2-1"
         },
@@ -325,7 +325,7 @@
                 "Mission Clear"
             ],
             "region": "Festival Day 4",
-            "requires": "|Yagyu|",
+            "requires": "|Yagyuu|",
             "hint_entrance": "Day 4",
             "sort-key": "key-0-5-5"
         },
@@ -373,7 +373,7 @@
                 "Mission Clear"
             ],
             "region": "Festival Day 5",
-            "requires": "|Ryobi|",
+            "requires": "|Ryoubi|",
             "hint_entrance": "Day 5",
             "sort-key": "key-0-6-3"
         },
@@ -409,7 +409,7 @@
                 "Mission Clear"
             ],
             "region": "Festival Day 5",
-            "requires": "|Yagyu|",
+            "requires": "|Yagyuu|",
             "hint_entrance": "Day 5",
             "sort-key": "key-0-6-6"
         },
@@ -553,7 +553,7 @@
                 "Mission Clear"
             ],
             "region": "Festival Day 7",
-            "requires": "|Ryona|",
+            "requires": "|Ryouna|",
             "hint_entrance": "Day 7",
             "sort-key": "key-0-8-6"
         },
@@ -565,7 +565,7 @@
                 "Mission Clear"
             ],
             "region": "Festival Day 7",
-            "requires": "|Ryobi|",
+            "requires": "|Ryoubi|",
             "hint_entrance": "Day 7",
             "sort-key": "key-0-8-7"
         },
@@ -666,14 +666,14 @@
             "sort-key": "key-0-9-7"
         },
         {
-            "name": "Day 8: Until the Final Moment - Ryoki Clear",
+            "name": "Day 8: Until the Final Moment - Ryouki Clear",
             "category": [
                 "Kagura Millennium Festival",
                 "Story Mode",
                 "Mission Clear"
             ],
             "region": "Festival Day 8",
-            "requires": "|Ryoki|",
+            "requires": "|Ryouki|",
             "hint_entrance": "Day 8",
             "sort-key": "key-0-9-8"
         },
@@ -685,7 +685,7 @@
                 "Mission Clear"
             ],
             "region": "Festival Day 8",
-            "requires": "|Ryobi| AND |Ryona| AND |Difficulty 5|",
+            "requires": "|Ryoubi| AND |Ryouna| AND |Difficulty 5|",
             "hint_entrance": "Day 8",
             "sort-key": "key-0-9-9"
         },
@@ -3103,7 +3103,7 @@
                 "Mission Clear"
             ],
             "region": "Dual Bloom",
-            "requires": "|Ryobi| AND |Mirai|",
+            "requires": "|Ryoubi| AND |Mirai|",
             "hint_entrance": "Dual Shinobi Hearts",
             "sort-key": "key-3-0-3"
         },
@@ -3114,7 +3114,7 @@
                 "Mission Clear"
             ],
             "region": "Dual Bloom",
-            "requires": "|Ryona| AND |Haruka|",
+            "requires": "|Ryouna| AND |Haruka|",
             "hint_entrance": "Dual Shinobi Hearts",
             "sort-key": "key-3-0-4"
         },
@@ -3180,7 +3180,7 @@
                 "Mission Clear"
             ],
             "region": "Dual Bloom",
-            "requires": "|Shiki| AND |Yagyu|",
+            "requires": "|Shiki| AND |Yagyuu|",
             "hint_entrance": "Dual Shinobi Hearts",
             "sort-key": "key-3-0-10"
         },
@@ -3191,7 +3191,7 @@
                 "Mission Clear"
             ],
             "region": "Dual Bloom",
-            "requires": "|Rin| AND |Daidoji|",
+            "requires": "|Rin| AND |Daidouji|",
             "hint_entrance": "Dual Shinobi Hearts",
             "sort-key": "key-3-0-11"
         },
@@ -3268,7 +3268,7 @@
                 "Mission Clear"
             ],
             "region": "Special Mission",
-            "requires": "|Daidoji|",
+            "requires": "|Daidouji|",
             "hint_entrance": "Special Missions",
             "sort-key": "key-4-1-4"
         },

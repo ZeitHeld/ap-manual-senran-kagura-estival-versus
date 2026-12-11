@@ -2,43 +2,43 @@
 	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
     "data": [
 		{
-            "name": "Ryona",
+            "name": "Ryouna",
             "requires": "|Ryōna|"
         },
 		{
-            "name": "Ryobi",
+            "name": "Ryoubi",
             "requires": "|Ryōbi|"
         },
 		{
-            "name": "Ryoki",
+            "name": "Ryouki",
             "requires": "|Ryōki|"
         },
 		{
-            "name": "Yagyu",
+            "name": "Yagyuuu",
             "requires": "|Yagyū|"
         },
 		{
-            "name": "Daidoji",
+            "name": "Daidouji",
             "requires": "|Daidōji|"
         },
         {
-            "name": "Ryona's Panties",
+            "name": "Ryouna's Panties",
             "requires": "|Ryōna's Panties|"
         },
 		{
-            "name": "Ryobi's Panties",
+            "name": "Ryoubi's Panties",
             "requires": "|Ryōbi's Panties|"
         },
 		{
-            "name": "Ryoki's Panties",
+            "name": "Ryouki's Panties",
             "requires": "|Ryōki's Panties|"
         },
 		{
-            "name": "Yagyu's Panties",
+            "name": "Yagyuuu's Panties",
             "requires": "|Yagyū's Panties|"
         },
 		{
-            "name": "Daidoji's Panties",
+            "name": "Daidouji's Panties",
             "requires": "|Daidōji's Panties|"
         },
 		{
@@ -54,7 +54,7 @@
             "requires": "|Ultimate Secret Ninja Arts|"
         },
 		{
-            "name": "Hanzo Scroll",
+            "name": "Hanzou Scroll",
             "requires": "|Hanzō Academy's Super-Secret Ninja Art Scroll|"
         },
 		{
@@ -81,7 +81,7 @@
         },
 		{
             "name": "All Scrolls",
-            "requires": "|Hanzo Scroll| AND |Gessen Scroll| AND |Hebijo Scroll| AND |Crimson Scroll|"
+            "requires": "|Hanzou Scroll| AND |Gessen Scroll| AND |Hebijo Scroll| AND |Crimson Scroll|"
         },
 		{
             "name": "Difficulty 1",
